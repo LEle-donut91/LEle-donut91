@@ -7,7 +7,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🌱 **Currently Learning** — TypeScript 학습 및 기존 JavaScript 프로젝트를 TypeScript로 마이그레이션
+- 🌱 **Currently Learning** — 안정적이고 예측 가능한 코드를 작성하기 위해 TypeScript를 중점적으로 학습
 - 🔍 **Interested In** — 사용자 중심 UI/UX, 데스크탑/반응형 웹, 재사용 가능한 컴포넌트 설계
 - 🤝 **Looking For** — 코드 품질과 협업 문화를 함께 고민하며 성장할 수 있는 개발자
 - 📫 **Contact** — [jrkenniya@gmail.com](mailto\:jrkenniya@gmail.com)
