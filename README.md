@@ -39,7 +39,6 @@
 ### 📱 Mobile
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white)
-![ViewBinding](https://img.shields.io/badge/ViewBinding-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![CameraX](https://img.shields.io/badge/CameraX-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge)
