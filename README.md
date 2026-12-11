@@ -82,4 +82,4 @@
 
 ---
 
-<p align="center">💙 Thanks for visiting my GitHub!</p>
+![footer](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=footer&reversal=false&textBg=false&fontSize=60&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=FFFFFF00&strokeWidth=0&desc=Thanks+for+visiting+my+GitHub%21&descSize=30&descAlign=50&descAlignY=60)
