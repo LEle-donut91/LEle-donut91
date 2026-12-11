@@ -1,13 +1,13 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Hi%2C+I%27m+LEle-donut91&textBg=false&fontSize=60&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=FFFFFF00&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
-#### 🚀 계속해서 도전하고 성장하는 프론트엔드 개발자
+> 계속해서 도전하고 성장하는 **프론트엔드 개발자** 🚀
 
-단순히 화면을 구현하는 것을 넘어, 사용자에게 쾌적한 웹 경험을 제공하는 프론트엔드 개발자가 되고 싶습니다.
+단순히 화면을 구현하는 것을 넘어, **사용자에게 쾌적한 웹 경험을 제공**하는 프론트엔드 개발자가 되고 싶습니다.
 
 
 ## 🧑‍💻 About Me
 
-- 🌱 **Currently Learning** — 안정적이고 예측 가능한 코드를 작성하기 위해 TypeScript를 중점적으로 학습
+- 🌱 **Currently Learning** — 안정적이고 예측 가능한 코드를 작성하기 위해 `TypeScript`를 중점적으로 학습
 - 🔍 **Interested In** — 사용자 중심 UI/UX, 데스크탑/반응형 웹, 재사용 가능한 컴포넌트 설계
 - 🤝 **Looking For** — 코드 품질과 협업 문화를 함께 고민하며 성장할 수 있는 개발자
 - 📫 **Contact** — [jrkenniya@gmail.com](mailto\:jrkenniya@gmail.com)
@@ -80,6 +80,5 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LEle-donut91)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@%EC%9D%B4%EC%84%9D%ED%98%84-m5k)
 
----
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=footer&reversal=false&textBg=false&fontSize=60&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=FFFFFF00&strokeWidth=0&desc=Thanks+for+visiting+my+GitHub%21&descSize=30&descAlign=50&descAlignY=60)
